@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+  <div class="header">
+    <h1>Expense Tracker</h1>
+    <button class="toggle-btn" onclick="toggleMode()">Toggle Dark/Light Mode</button>
+  </div>
+
+  <div class="container">
+    <!-- Left Column -->
+    <div class="left-column">
+      <h2>Add Expense</h2>
+      <form id="expense-form">
+        <input type="text" id="name" placeholder="Expense Name" required>
+        <input type="number" id="amount" placeholder="Amount" required>
+        <input type="date" id="date" required>
+        <select id="category">
+          <option value="Food">Food</option>
+          <option value="Transport">Transport</option>
+          <option value="Shopping">Shopping</option>
+          <option value="Other">Other</option>
+        </select>
+        <button type="submit">Add Expense</button>
+      </form>
+    </div>
+
+    <!-- Right Column -->
+    <div class="right-column">
+      <h2>Balance</h2>
+      <h3>Total Expenses: <span id="total">0</span></h3>
+
+      <h2>Expenses</h2>
+      <table id="expense-table">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Amount</th>
+            <th>Date</th>
+            <th>Category</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
